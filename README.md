@@ -1,5 +1,5 @@
-# AFRL
-## AN OFFICIAL IMPLEMENTATION
-easily just use "pip install -r requirements.txt"
-and then run the code by "py AFRL.py"
-give it an input and output address 
+# EnCoD
+## AN UNOFFICIAL IMPLEMENTATION
+just change datasets in EnCoD.py in the main function and train your model.
+the model will be saved and you can use it in EnCoD.ipynb
+
